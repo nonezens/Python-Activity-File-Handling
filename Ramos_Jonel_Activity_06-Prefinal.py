@@ -1,0 +1,6 @@
+text = input("Enter a URL: ")
+before, sep, after = text.partition('://')
+print("Protocol: " + before)
+before, sep, after = after.partition('/')
+print("Domain : " + before)
+print("Path: " + after)

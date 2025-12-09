@@ -1,0 +1,7 @@
+text = input("Enter a date(MM/DD/YYYY): ")
+before, sep, after = text.partition('/')
+print("Month: " + before)
+before, sep, after = after.rpartition('/')
+print("Day: " + before)
+before, sep, after = text.rpartition('/')
+print("Year: " + after)
